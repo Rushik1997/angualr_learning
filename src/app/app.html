@@ -1,0 +1,7 @@
+<h1>My Angular Application</h1>
+
+<app-user [name] = "userName"
+(userClicked)="receiveMessage($event)"></app-user>
+
+<p>Hello {{ userName }}</p>
+<button (click)="changeName()">Change Name</button>
